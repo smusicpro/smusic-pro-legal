@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SMusic Pro — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for SMusic Pro on macOS." />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #e3873d;
+      --link: #0066cc;
+      --pill-bg: rgba(227, 135, 61, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #f09a52;
+        --link: #2997ff;
+        --pill-bg: rgba(240, 154, 82, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 16px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--link);
+      text-decoration: none;
+    }
+    .back-link:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 38px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .effective-date {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(127, 127, 127, 0.14);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <a class="back-link" href="./index.html">&larr; Back to SMusic Pro Support</a>
+      <h1>Privacy Policy</h1>
+      <p class="effective-date">Effective Date: November 29, 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Summary — Zero Data Collection, Analytics, or Tracking</h2>
+      <p>
+        SMusic Pro is built to run privately on your Mac. We do <strong>not</strong> require user accounts, do <strong>not</strong> embed third-party analytics, crash-reporting, or advertising SDKs, do <strong>not</strong> collect telemetry or usage logs, and do <strong>not</strong> track you across apps or websites. We do not operate any backend database that stores your personal information, music library, audio files, or lyrics.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. 100% On-Device Core ML Audio &amp; Lyric Processing</h2>
+      <p>
+        All audio playback, loudness analysis, vocal stem isolation (MIT-licensed <code>HTDemucs</code>), and forced lyric alignment (Apache-2.0 <code>Wav2Vec2</code> + CTC Viterbi alignment) execute <strong>100% locally on your Mac</strong> using Apple Core ML and Accelerate frameworks. Neither your audio files nor the lyrics you type or paste are ever uploaded to us or any third-party AI cloud service.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Optional LRCLIB Metadata-Only Lookup</h2>
+      <p>
+        If you explicitly click to fetch synced lyrics from <strong>LRCLIB</strong> (<code>https://lrclib.net</code>), SMusic Pro sends an HTTPS request directly from your Mac to LRCLIB containing only basic track metadata needed to locate public lyrics (track title, artist name, album title, and track duration). No audio data, user identifiers, or full library inventories are transmitted. Your interaction with LRCLIB is subject to LRCLIB's public service policies.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Apple StoreKit Purchases &amp; Subscriptions</h2>
+      <p>
+        SMusic Pro subscriptions (Monthly and Annual) and the Lifetime Unlock are processed exclusively by <strong>Apple</strong> through StoreKit 2 and your Apple Account. SMusic Pro verifies cryptographically signed entitlement receipts locally on your device and never receives, views, or stores your payment card details, billing address, or Apple Account credentials.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Local App Sandbox, Bookmarks &amp; Data Deletion</h2>
+      <p>
+        SMusic Pro operates inside the macOS App Sandbox and stores data exclusively on your Mac:
+      </p>
+      <ul>
+        <li><strong>App Preferences:</strong> Saved locally via macOS <code>UserDefaults</code> inside the app container.</li>
+        <li><strong>Security-Scoped Bookmarks:</strong> When you explicitly authorize an external music folder via <strong>Settings &rarr; Lyrics &amp; AI &rarr; Authorize Music Folder</strong>, macOS issues a local security-scoped bookmark so SMusic Pro can access that folder and save <code>.lrc</code> files. You can revoke any authorized folder at any time in Settings.</li>
+        <li><strong>Lyrics &amp; Compiled Models:</strong> Synced <code>.lrc</code> files and locally compiled Core ML model caches are stored on your Mac inside your authorized music folder or SMusic Pro's sandboxed Application Support container.</li>
+        <li><strong>Deleting Your Local Data:</strong> You can clear compiled Core ML model caches and revoke folder bookmarks directly inside <strong>SMusic Pro &rarr; Settings</strong>, delete any <code>.lrc</code> files in Finder, or remove SMusic Pro and its container directory to erase all local app state.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        SMusic Pro does not collect personal information from any user, including children under the age of 13 (or the applicable minimum age in your jurisdiction).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Policy &amp; Contact Us</h2>
+      <p>
+        If we update this Privacy Policy, we will post the revised policy at this URL with an updated Effective Date. For any privacy questions or requests, contact us at:
+      </p>
+      <p>
+        <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 SMusic Pro. All rights reserved.</span>
+      <nav class="footer-links" aria-label="Legal navigation">
+        <a href="./index.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>
+        <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">Contact</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

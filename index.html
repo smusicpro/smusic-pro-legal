@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SMusic Pro — Support</title>
+  <meta name="description" content="Official Support &amp; Quick Help for SMusic Pro on macOS." />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #e3873d;
+      --link: #0066cc;
+      --pill-bg: rgba(227, 135, 61, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #f09a52;
+        --link: #2997ff;
+        --pill-bg: rgba(240, 154, 82, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 40px;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+    .subtitle {
+      max-width: 620px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 30px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 17px;
+      font-weight: 600;
+    }
+    h3:first-of-type {
+      margin-top: 8px;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    .muted {
+      color: var(--muted);
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    .cta-button:hover {
+      opacity: 0.92;
+      text-decoration: none;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(127, 127, 127, 0.14);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">macOS Universal App</span>
+      <h1>SMusic Pro Support</h1>
+      <p class="subtitle">
+        High-resolution macOS music player and 100% on-device Core ML lyric synchronization studio.
+      </p>
+    </header>
+
+    <section class="card" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">About SMusic Pro</h2>
+      <p>
+        SMusic Pro pairs audiophile local music playback (Apple Music library integration, external lossless folders, 10-band parametric EQ, and EBU R128 Smart Loudness) with on-device Guided AI Lyric Alignment powered by Apple Core ML (HTDemucs vocal isolation and Wav2Vec2 forced alignment) for Enhanced LRC word-by-word karaoke highlighting.
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Support</h2>
+      <p class="muted">
+        Need help with playback, lyric alignment, or your SMusic Pro purchase? Email us directly and include your macOS version and Mac model if reporting a bug.
+      </p>
+      <p>
+        <a class="cta-button" href="mailto:YOUR_SUPPORT_EMAIL@example.com">Email Support</a>
+      </p>
+      <p class="muted" style="margin-top: 12px; font-size: 14px;">
+        Direct email: <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="help-heading">
+      <h2 id="help-heading">Quick Help</h2>
+
+      <h3>1. Authorizing External Music Folders &amp; .lrc Sidecars</h3>
+      <p>
+        Because SMusic Pro runs inside the macOS App Sandbox to protect your privacy, external music directories (such as external SSDs, NAS shares, or custom folders outside your Apple Music library) require one-time read/write authorization so SMusic Pro can play audio and save <code>.lrc</code> lyric sidecar files alongside your tracks:
+      </p>
+      <ul>
+        <li>Open <strong>SMusic Pro &rarr; Settings (<code>&#8984;,</code>) &rarr; Lyrics &amp; AI &rarr; Authorize Music Folder</strong>.</li>
+        <li>Select the parent folder containing your music collection and click <strong>Authorize</strong>.</li>
+        <li>SMusic Pro stores an encrypted macOS Security-Scoped Bookmark locally so access persists across launches until you revoke it in Settings.</li>
+      </ul>
+
+      <h3>2. Restoring or Managing Subscriptions</h3>
+      <p>
+        All SMusic Pro plans (Monthly, Annual with 7-day introductory trial, and one-time Lifetime Unlock) are billed and verified directly through your Apple Account via StoreKit 2:
+      </p>
+      <ul>
+        <li><strong>Restore Purchases:</strong> Open SMusic Pro, open <strong>Settings</strong> or the <strong>Upgrade to SMusic Pro</strong> window, and click <strong>Restore Purchases</strong> while signed in to the same Apple Account.</li>
+        <li><strong>Manage or Cancel Auto-Renewable Plans:</strong> Open the <strong>App Store</strong> app on your Mac (or <strong>System Settings &rarr; Apple Account &rarr; Media &amp; Purchases &rarr; Subscriptions</strong>) to switch plans or cancel at least 24 hours before renewal.</li>
+      </ul>
+
+      <h3>3. System Requirements</h3>
+      <ul>
+        <li><strong>Operating System:</strong> macOS 15.2 or later.</li>
+        <li><strong>Architecture:</strong> Universal binary natively supporting both <strong>Apple Silicon</strong> (<code>arm64</code> with Metal GPU Core ML acceleration) and <strong>Intel</strong> Macs (<code>x86_64</code> with multi-core parallel CPU Core ML workers).</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="legal-heading">
+      <h2 id="legal-heading">Legal &amp; Privacy</h2>
+      <ul>
+        <li><a href="./privacy.html">SMusic Pro Privacy Policy</a></li>
+        <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple Standard Licensed Application End User License Agreement (Terms of Use)</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 SMusic Pro. All rights reserved.</span>
+      <nav class="footer-links" aria-label="Legal navigation">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>
+        <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">Contact</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
